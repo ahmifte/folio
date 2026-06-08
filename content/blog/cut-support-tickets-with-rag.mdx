@@ -1,0 +1,32 @@
+---
+title: "How I cut a DTC brand's support tickets by ~60% with a RAG assistant"
+description: "A practical breakdown of grounding an assistant in real help-center and order data — and measuring deflection."
+date: "2026-05-20"
+tags: ["rag", "support", "case-study"]
+---
+
+Most "AI support" projects fail for the same reason: the bot is confidently wrong.
+The fix is not a bigger model — it is grounding answers in the company's own data
+and measuring deflection honestly.
+
+## The setup
+
+The brand had a help center, an order database, and a support team drowning in
+the same handful of questions: where is my order, how do returns work, what is
+your sizing.
+
+## The approach
+
+1. Indexed the help center and order-status data into a retrieval layer.
+2. Constrained the assistant to answer only from retrieved context, with a clear
+   fallback to a human when confidence was low.
+3. Instrumented every conversation so we could measure deflection, not vibes.
+
+## The result
+
+Within 30 days, first-response volume to the human team dropped sharply — roughly
+60% of the repetitive questions were resolved by the assistant, with satisfaction
+holding steady.
+
+If you have a support team answering the same questions all day, that is exactly
+the kind of workflow worth automating.
